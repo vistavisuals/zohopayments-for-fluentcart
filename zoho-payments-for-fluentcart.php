@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Zoho Payments for FluentCart
  * Plugin URI: https://www.zoho.com/payments/
- * Description: Zoho Payments embedded checkout gateway for FluentCart (India & US editions) with on-demand OAuth token caching.
+ * Description: Zoho Payments embedded checkout gateway for FluentCart (India & US editions).
  * Author: Zoho Payments
  * Author URI: https://www.zoho.com/payments/
  * Version: 1.0
